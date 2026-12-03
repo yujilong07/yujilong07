@@ -267,23 +267,16 @@ Open To:
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=yujilong07&show_icons=true&theme=tokyonight&border_radius=10&hide_border=false&include_all_commits=true&count_private=true" />
+<!-- Stats + top languages: served from your own Vercel instance of github-readme-stats
+     (the public github-readme-stats.vercel.app deployment is paused). -->
+<img height="175" src="https://readme-stats-yujilong07.vercel.app/api?username=yujilong07&show_icons=true&theme=tokyonight&border_radius=10&include_all_commits=true&count_private=true" />
 &nbsp;
-<img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=yujilong07&theme=tokyonight&border_radius=10&hide_border=false" />
+<!-- Streak stats moved from Heroku to streak-stats.demolab.com -->
+<img height="175" src="https://streak-stats.demolab.com/?user=yujilong07&theme=tokyonight&border_radius=10" />
 
 <br/><br/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yujilong07&layout=compact&theme=tokyonight&border_radius=10&hide_border=false&langs_count=8" />
-
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=yujilong07&theme=tokyonight&no-frame=true&margin-w=12&row=2&column=4"/>
+<img height="175" src="https://readme-stats-yujilong07.vercel.app/api/top-langs/?username=yujilong07&layout=compact&theme=tokyonight&border_radius=10&langs_count=8" />
 
 </div>
 
@@ -299,7 +292,11 @@ Open To:
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<!-- Generated daily by .github/workflows/snake.yml into the `output` branch of this repo -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yujilong07/yujilong07/output/github-contribution-grid-snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/yujilong07/yujilong07/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake"/>
+</picture>
 
 </div>
 

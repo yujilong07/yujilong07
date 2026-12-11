@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=140&section=header&text=&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=2800&pause=1200&color=A78BFA&center=true&vCenter=true&width=960&lines=Markiian+Babaiev;Backend+Developer;AI+%26+ML+Engineer;Python+%7C+FastAPI+%7C+Docker;Building+from+Rome%2C+Italy" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=2800&pause=1200&color=A78BFA&center=true&vCenter=true&width=960&lines=Markiian+Babaiev;Python+Backend+Developer;LLM+%26+AI+Products;FastAPI+%7C+PostgreSQL+%7C+Docker;Building+from+Rome%2C+Italy" alt="Typing SVG" />
 
 <br/>
 
@@ -23,20 +23,14 @@
     <img src="https://img.shields.io/badge/Email-Reach_Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="https://github.com/yujilong07" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  &nbsp;
   <a href="https://t.me/meilong23" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-Message-0088cc?style=for-the-badge&logo=telegram&logoColor=white"/>
   </a>
+  &nbsp;
+  <a href="https://mlgr.onrender.com" target="_blank">
+    <img src="https://img.shields.io/badge/MLGR-Try_it_live-ec4899?style=for-the-badge&logo=render&logoColor=white"/>
+  </a>
 </p>
-
-<img src="https://komarev.com/ghpvc/?username=yujilong07&color=7C3AED&style=flat-square&label=Profile+Views"/>
-&nbsp;
-<img src="https://img.shields.io/github/followers/yujilong07?style=flat-square&color=6366F1&label=Followers"/>
-&nbsp;
-<img src="https://img.shields.io/github/stars/yujilong07?style=flat-square&color=A78BFA&label=Stars"/>
 
 </div>
 
@@ -46,13 +40,15 @@
 
 ## About
 
-I'm a **backend developer and AI engineer** studying Computer Science with a specialization in Artificial Intelligence at **NURE (Kharkiv National University of Radio Electronics)**, currently living and studying remotely from **Rome, Italy**.
+I'm a **Python backend developer** and second-year Computer Science student (specialization: **Artificial Intelligence**) at **NURE — Kharkiv National University of Radio Electronics**, studying remotely from **Rome, Italy**.
 
-I build backend systems and AI-powered applications — from async task pipelines with Celery and Redis, to LLM-integrated products with streaming responses, to Dockerized multi-service architectures. My work ranges from a production AI document-generation platform to hackathon-built contract analysis tools, alongside hands-on cloud infrastructure work (AWS, CI/CD) on a live team project.
+I build backend systems and LLM-powered products and take them all the way to production. My main project, **[MLGR](https://github.com/yujilong07/MLGR)**, is a live platform that turns student notes into academic documents formatted to the standard: FastAPI, PostgreSQL, Redis, a job queue, 200+ tests, CI and deployment, all built and maintained by me. Last summer I worked as a backend developer and DevOps engineer on a team SaaS project at the NIX bootcamp (Django + AWS + GitLab CI/CD).
 
-Outside of backend work, I tinker with embedded hardware (ESP32) and I'm currently designing a C++ system-level application from the ground up.
+Outside Python I write Java (a WebSocket messenger), C++ (a Linux focus tracker in progress) and tinker with ESP32 hardware.
 
-**Open to:** Junior Backend Developer roles · AI/ML Engineer opportunities · Remote & Rome-based positions
+**Long-term goal:** ML Backend / MLOps engineering.
+
+**Open to:** Junior Python Backend roles · AI/LLM-focused backend roles · Remote, Rome-based or EU positions
 
 ---
 
@@ -67,7 +63,7 @@ Outside of backend work, I tinker with embedded hardware (ESP32) and I'm current
 ### Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,nodejs&theme=dark"/>
 </p>
 
 ### Databases & Infrastructure
@@ -79,121 +75,133 @@ Outside of backend work, I tinker with embedded hardware (ESP32) and I'm current
 ### Cloud & Tooling
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,git,github,postman&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=aws,githubactions,gitlab,git,postman,vim&theme=dark"/>
 </p>
 
 ---
 
-## AI / ML & Backend Expertise
+## What I Work With
 
-| Domain | Proficiency | Details |
+| Domain | Level | Details |
 |---|---|---|
-| **Backend Engineering** | Advanced | FastAPI, Flask, REST APIs, JWT auth, SQLAlchemy, Pydantic |
-| **Async & Task Systems** | Advanced | Celery, Redis caching & task queues |
-| **LLM Integration** | Advanced | Prompt engineering, streaming responses, API integration |
-| **Containerization** | Advanced | Docker, Docker Compose, multi-service architectures |
-| **Cloud Infrastructure** | Experienced | AWS (ECR, Elastic Beanstalk, S3), GitLab CI/CD |
-| **Machine Learning** | Learning | Neural networks, model fundamentals |
+| **Backend Engineering** | Advanced | FastAPI, Flask, Django, REST APIs, JWT auth, SQLAlchemy / SQLModel, Alembic, Pydantic |
+| **LLM Integration** | Advanced | OpenAI-compatible APIs (Groq, Regolo AI), streaming responses, fallback models, caching, prompts that don't invent facts |
+| **Async & Job Systems** | Advanced | Celery, Redis queues, limited-concurrency build queues, rate limiting (slowapi) |
+| **Testing & Quality** | Experienced | pytest (200+ tests in MLGR), JUnit 5, Mockito, CI on every push |
+| **Containers & Deploy** | Advanced | Docker, Docker Compose, Caddy, Render, Railway, Netlify, Neon PostgreSQL |
+| **Cloud & CI/CD** | Experienced | AWS (ECR, Elastic Beanstalk, S3), GitHub Actions, GitLab CI/CD |
+| **Data & ML** | Learning | NumPy, pandas, EDA, regression, A/B testing, time-series forecasting (SARIMAX), Dash |
 
 ---
 
 ## Featured Projects
 
-<details>
-<summary><b>MLGR — AI-Powered Lab Report Generator</b></summary>
+<details open>
+<summary><b>MLGR — Academic Report Generator with AI</b> &nbsp;·&nbsp; <a href="https://mlgr.onrender.com">live</a></summary>
 
 <br/>
 
-> Platform that generates fully formatted, university-compliant lab reports from raw student notes, released as v1.0.0.
+> Students write the content; MLGR builds a properly formatted `.docx`, PDF or LaTeX document, and AI drafts the introduction and conclusion from their own work. Live in production, current release **v1.1.2**.
 
 | Attribute | Detail |
 |---|---|
-| **Stack** | FastAPI · PostgreSQL · Redis · Celery · Docker Compose · Groq API |
-| **Features** | Streamed AI responses, async `.docx` generation, JWT auth, rate limiting |
-| **Formatting** | Follows ДСТУ 3008:2015 (Ukrainian academic document standard) |
-| **CI/CD** | GitHub Actions |
+| **Stack** | FastAPI · SQLModel · Alembic · PostgreSQL (Neon) · Redis · Celery · Docker · Caddy · Groq API |
+| **Documents** | Lab reports, essays (реферат), coursework and diploma theses; title pages for 27 universities and colleges |
+| **Output** | DOCX with a real table of contents, server-rendered PDF preview, LaTeX export ready for Overleaf |
+| **Standards** | ДСТУ 3008:2015 (Ukraine), Italian and Slovak university conventions, APA-like international |
+| **AI** | Streamed introduction and conclusion, long works summarised part by part, fallback model and caching |
+| **Interface** | Ukrainian · English · Italian · Slovak, live A4 preview, formula editor, Python → LaTeX |
+| **Production** | Build queue with place-in-queue indicator, stateless web service, strict CSP, rate limits and quotas, e-mail verification and password reset, 200+ tests, CI on every push, Render deploys from `master` |
 | **Repository** | [github.com/yujilong07/MLGR](https://github.com/yujilong07/MLGR) |
 
-**What it does:** Turns raw notes into a polished, standards-compliant lab report — this is my strongest portfolio project, combining a real LLM pipeline with async infrastructure end to end.
+**Why it matters:** this is my strongest project: a real product with real users, where I own everything from the LLM pipeline and document rendering to the queue, security and deployment.
 
 </details>
 
 <details>
-<summary><b>UpStack — Team SaaS Project (Summer Camp)</b></summary>
+<summary><b>ContractAI — AI Contract Analysis Platform</b> &nbsp;·&nbsp; Rome AI & Tech Week 2026 hackathon</summary>
 
 <br/>
 
-> Full-stack team project where I own cloud infrastructure and CI/CD.
+> Upload a PDF or DOCX contract and get legal analysis, risk scoring, charts and a voice summary in Italian. Built for Italian SMEs that review supplier contracts without a legal team.
 
 | Attribute | Detail |
 |---|---|
-| **Stack** | Django · React · Supabase/PostgreSQL · AWS · Docker |
-| **My role** | Cloud infrastructure & CI/CD |
-| **Delivered** | ECR, Elastic Beanstalk, S3 static hosting, GitLab CI/CD pipelines |
-
-**What it does:** A team-built SaaS application; I handle deployment, containerization, and the AWS infrastructure backing it.
-
-</details>
-
-<details>
-<summary><b>ContractAI — AI Contract Analysis Platform</b></summary>
-
-<br/>
-
-> Built during Rome AI & Tech Week 2026.
-
-| Attribute | Detail |
-|---|---|
-| **Stack** | FastAPI · Pydantic · LLM APIs (Regolo AI/Qwen) · PDF/DOCX parsing · ElevenLabs |
+| **Stack** | FastAPI · Pydantic · Regolo AI (Qwen, OpenAI SDK) · PDF/DOCX parsing · ElevenLabs · Vite + JS · Chart.js |
+| **Features** | Structured data extraction from contracts, chat with answers citing specific clauses, per-user chat history and folders, Google Calendar integration |
+| **My role** | Backend and AI pipeline |
 | **Repository** | [github.com/yujilong07/ContractAI](https://github.com/yujilong07/ContractAI) |
 
-**What it does:** Parses contract documents, extracts structured information using an LLM, and generates spoken voice summaries.
+</details>
+
+<details>
+<summary><b>UpStack — Team SaaS Project</b> &nbsp;·&nbsp; NIX Summer Bootcamp 2026</summary>
+
+<br/>
+
+> Full-stack team project where I was responsible for backend logic and the whole cloud infrastructure.
+
+| Attribute | Detail |
+|---|---|
+| **Stack** | Django · React · Supabase / PostgreSQL · AWS · Docker |
+| **My role** | Backend developer & DevOps |
+| **Delivered** | Backend logic, deployment to AWS (ECR, Elastic Beanstalk, S3 static hosting), GitLab CI/CD pipelines |
 
 </details>
 
 <details>
-<summary><b>DevTracker — Developer Progress Tracker</b></summary>
+<summary><b>MeiGa — Desktop Messenger in Java</b></summary>
 
 <br/>
 
-> Full-stack platform for tracking developer progress with authentication and streak systems.
+> Real-time chat, file sharing and peer-to-peer audio calls over a custom WebSocket server.
 
 | Attribute | Detail |
 |---|---|
-| **Stack** | Flask · PostgreSQL · SQLAlchemy · JWT |
-| **Deployment** | Railway (backend) · Netlify (frontend) |
-| **Repository** | [github.com/yujilong07/SeDevu](https://github.com/yujilong07/SeDevu) |
-
-</details>
-
-<details>
-<summary><b>MeiGa — Real-Time Messaging App</b></summary>
-
-<br/>
-
-> Desktop and web messaging client with a Java WebSocket backend.
-
-| Attribute | Detail |
-|---|---|
-| **Stack** | Java 17 · WebSocket · JavaFX · HikariCP · PostgreSQL · UDP audio |
+| **Stack** | Java 17 · JavaFX · java-websocket · PostgreSQL · HikariCP · Maven · JUnit 5 / Mockito · Docker Compose |
+| **Features** | Read receipts, edit/delete messages, typing indicator, user search, file and image sharing, UDP audio calls with WebSocket signalling |
 | **Repository** | [github.com/yujilong07/MeiGa](https://github.com/yujilong07/MeiGa) |
 
 </details>
 
 <details>
-<summary><b>FocusGuard — Cross-Platform Focus Tracker (in progress)</b></summary>
+<summary><b>DevTracker (SeDevu) — Learning Tracker for Developers</b> &nbsp;·&nbsp; <a href="https://golden-biscotti-372732.netlify.app/index.html">live</a></summary>
 
 <br/>
 
-> C++ pet project: a focus/attention tracker with a planned computer-vision layer.
+> Track learning topics, log daily progress and keep a streak, inspired by GitHub's contribution graph.
 
 | Attribute | Detail |
 |---|---|
-| **Stack** | C++ · Win32 API · Qt · OpenCV YuNet · YOLOv8n (ONNX Runtime) · MediaPipe |
-| **Design** | Clean `IWindowWatcher` abstraction for future Linux/Android backends |
-| **Status** | Vision & Scope docs complete (Wiegers standard); Phase 1 (Windows core tracking) in progress |
+| **Stack** | Flask · Flask-SQLAlchemy · Flask-Migrate · PostgreSQL · JWT (with token blocklist) · bcrypt · Gunicorn · Chart.js |
+| **Deployment** | Railway (API + PostgreSQL) · Netlify (frontend) |
+| **Repository** | [github.com/yujilong07/SeDevu](https://github.com/yujilong07/SeDevu) |
 
-**What it does:** Monitors active windows and browser domains with a warn-then-block state machine, weekly usage reports, and (planned) presence/gaze/phone-detection via computer vision.
+</details>
+
+<details>
+<summary><b>FocusGuard — Focus Tracker in C++</b> &nbsp;·&nbsp; in progress</summary>
+
+<br/>
+
+> A focus/productivity tool that watches active windows and blocks distracting apps with a warn-then-block state machine, with a desktop and a phone version linked together.
+
+| Attribute | Detail |
+|---|---|
+| **Stack** | C++17 · CMake · KWin scripting · D-Bus (sd-bus) · planned computer vision (OpenCV, YOLO, MediaPipe) |
+| **Design** | Platform-independent core (`FocusStateMachine`, `SessionManager`) behind abstract interfaces (`IWindowWatcher`, `ICameraWatcher`); Linux / KDE Plasma is the first target |
+
+</details>
+
+<details>
+<summary><b>Smaller projects</b></summary>
+
+<br/>
+
+| Project | What it is |
+|---|---|
+| [MeiStatLib](https://github.com/yujilong07/MeiStatLib) | Python library of 33 statistical functions on top of NumPy: descriptive stats, correlation (Pearson, Spearman, Kendall), normalization |
+| [Meitator](https://github.com/yujilong07/Meitator) | C++ CLI that converts DOCX ↔ PDF through headless LibreOffice, with file search and name-conflict handling |
 
 </details>
 
@@ -201,56 +209,61 @@ Outside of backend work, I tinker with embedded hardware (ESP32) and I'm current
 
 ## Experience
 
-### Backend & DevOps — Nix Summer Bootcamp (UpStack Team Project)
-`May 2026 – July 2026 (3 months)`
+### Backend Developer & DevOps — NIX Summer Bootcamp (UpStack team project)
+`Summer 2026 · remote`
 
-Worked as a backend developer and DevOps engineer on **UpStack**, a team-built SaaS application, owning both application logic and cloud infrastructure.
+Worked on **UpStack**, a team-built SaaS application, owning both backend logic and cloud infrastructure.
 
-- Implemented backend application logic (Django)
-- Deployed the application to the cloud (AWS: ECR, Elastic Beanstalk, S3 static hosting)
-- Set up and maintained CI/CD pipelines (GitLab CI/CD)
+- Implemented backend application logic in Django
+- Deployed the application to AWS (ECR, Elastic Beanstalk, S3 static hosting)
+- Set up and maintained GitLab CI/CD pipelines
 
-`Django` `AWS` `Docker` `CI/CD` `PostgreSQL`
+`Django` `AWS` `Docker` `GitLab CI/CD` `PostgreSQL`
+
+### Creator & Maintainer — MLGR
+`2026 – present`
+
+Designed, built and run a public LLM-powered document platform: from v1.0.0 to v1.1.2 with multi-language support, LaTeX export, a build queue, security hardening and 200+ automated tests.
+
+`FastAPI` `PostgreSQL` `Redis` `Celery` `Docker` `LLM`
 
 ---
 
-## Achievements
+## Highlights
 
 <div align="center">
 
-| Recognition | Details |
+| | |
 |---|---|
-| ContractAI | Built at Rome AI & Tech Week 2026 hackathon |
-| UpStack | Owned cloud infrastructure & CI/CD for team SaaS project |
-| MLGR v1.0.0 | Released — production LLM-integrated document platform |
-| Async Systems | Built Celery + Redis task pipelines in production-style apps |
+| 🚀 **MLGR in production** | Live at [mlgr.onrender.com](https://mlgr.onrender.com), 4 interface languages, 4 formatting standards, 27 universities |
+| 🧪 **Tested & automated** | 200+ pytest tests, CI on every push, auto-deploy from `master` |
+| 🏆 **Hackathon** | Built ContractAI at Rome AI & Tech Week 2026 |
+| ☁️ **Cloud & DevOps** | Owned AWS infrastructure and CI/CD for a team SaaS at NIX bootcamp |
 
 </div>
 
 ---
 
-## Currently Learning
+## Currently
 
 ```yaml
-Learning:
-  - Machine Learning fundamentals & neural networks
-  - Distributed backend systems
-  - Advanced Docker & DevOps workflows
-  - System design
-
 Building:
-  - FocusGuard (C++ focus/attention tracker with CV layer)
-  - UpStack (team SaaS — cloud infra & CI/CD)
+  - MLGR: growing the user base and preparing it for more load
+  - FocusGuard: C++ focus tracker (Linux first, phone version next)
 
-Exploring:
-  - LLM integration patterns
-  - Computer vision (OpenCV, YOLO, MediaPipe)
-  - MLOps / ML backend engineering (long-term goal)
+Learning:
+  - Machine learning & neural networks
+  - Data analysis: regression, A/B testing, time-series forecasting
+  - System design & distributed backend systems
+  - Advanced Docker & DevOps workflows
+
+Long-term:
+  - ML Backend / MLOps engineering
 
 Open To:
-  - Junior Backend Developer roles (Python)
-  - AI/ML Engineer opportunities
-  - Remote & Rome-based positions
+  - Junior Python Backend Developer roles
+  - AI / LLM-focused backend roles
+  - Remote, Rome-based & EU positions
 ```
 
 ---
@@ -260,45 +273,6 @@ Open To:
 - Ukrainian — Native
 - English — B2
 - Italian — B1
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<!-- Stats + top languages: served from your own Vercel instance of github-readme-stats
-     (the public github-readme-stats.vercel.app deployment is paused). -->
-<img height="175" src="https://readme-stats-yujilong07.vercel.app/api?username=yujilong07&show_icons=true&theme=tokyonight&border_radius=10&include_all_commits=true&count_private=true" />
-&nbsp;
-<!-- Streak stats moved from Heroku to streak-stats.demolab.com -->
-<img height="175" src="https://streak-stats.demolab.com/?user=yujilong07&theme=tokyonight&border_radius=10" />
-
-<br/><br/>
-
-<img height="175" src="https://readme-stats-yujilong07.vercel.app/api/top-langs/?username=yujilong07&layout=compact&theme=tokyonight&border_radius=10&langs_count=8" />
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yujilong07&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-</div>
-
-<div align="center">
-
-<!-- Generated daily by .github/workflows/snake.yml into the `output` branch of this repo -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yujilong07/yujilong07/output/github-contribution-grid-snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/yujilong07/yujilong07/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake"/>
-</picture>
-
-</div>
 
 ---
 
@@ -312,10 +286,6 @@ Open To:
 &nbsp;
 <a href="https://www.linkedin.com/in/markiian-babaiev-79197b353/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-Markiian_Babaiev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://github.com/yujilong07" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-yujilong07-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 &nbsp;
 <a href="https://t.me/meilong23" target="_blank">
